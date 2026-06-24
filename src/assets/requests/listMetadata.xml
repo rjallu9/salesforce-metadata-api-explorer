@@ -1,0 +1,18 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:met="http://soap.sforce.com/2006/04/metadata">
+   <soapenv:Header>
+      <met:SessionHeader>
+         <met:sessionId>SESSION_ID</met:sessionId>
+      </met:SessionHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <met:listMetadata>
+         <!--Zero or more repetitions:-->
+         <met:queries>
+            <!--Optional:-->
+            <met:folder>?</met:folder>
+            <met:type>?</met:type>
+         </met:queries>
+         <met:asOfVersion>API_VERSION</met:asOfVersion>
+      </met:listMetadata>
+   </soapenv:Body>
+</soapenv:Envelope>

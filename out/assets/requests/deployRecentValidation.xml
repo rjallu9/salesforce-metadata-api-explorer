@@ -1,0 +1,20 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:met="http://soap.sforce.com/2006/04/metadata">
+   <soapenv:Header>
+      <met:DebuggingHeader>
+         <!--Zero or more repetitions:-->
+         <met:categories>
+            <met:category>?</met:category>
+            <met:level>?</met:level>
+         </met:categories>
+         <met:debugLevel>?</met:debugLevel>
+      </met:DebuggingHeader>
+      <met:SessionHeader>
+         <met:sessionId>SESSION_ID</met:sessionId>
+      </met:SessionHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <met:deployRecentValidation>
+         <met:validationId>?</met:validationId>
+      </met:deployRecentValidation>
+   </soapenv:Body>
+</soapenv:Envelope>

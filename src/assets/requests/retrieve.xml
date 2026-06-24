@@ -1,0 +1,65 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:met="http://soap.sforce.com/2006/04/metadata">
+   <soapenv:Header>
+      <met:SessionHeader>
+         <met:sessionId>SESSION_ID</met:sessionId>
+      </met:SessionHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <met:retrieve>
+         <met:retrieveRequest>
+            <met:apiVersion>API_VERSION</met:apiVersion>
+            <!--Zero or more repetitions:-->
+            <met:packageNames>?</met:packageNames>
+            <!--Zero or more repetitions:-->
+            <met:rootTypesWithDependencies>?</met:rootTypesWithDependencies>
+            <met:singlePackage>?</met:singlePackage>
+            <!--Zero or more repetitions:-->
+            <met:specificFiles>?</met:specificFiles>
+            <!--Optional:-->
+            <met:unpackaged>
+               <!--Optional:-->
+               <met:fullName>?</met:fullName>
+               <!--Optional:-->
+               <met:apiAccessLevel>?</met:apiAccessLevel>
+               <!--Optional:-->
+               <met:description>?</met:description>
+               <!--Optional:-->
+               <met:namespacePrefix>?</met:namespacePrefix>
+               <!--Zero or more repetitions:-->
+               <met:objectPermissions>
+                  <!--Optional:-->
+                  <met:allowCreate>?</met:allowCreate>
+                  <!--Optional:-->
+                  <met:allowDelete>?</met:allowDelete>
+                  <!--Optional:-->
+                  <met:allowEdit>?</met:allowEdit>
+                  <!--Optional:-->
+                  <met:allowRead>?</met:allowRead>
+                  <!--Optional:-->
+                  <met:modifyAllRecords>?</met:modifyAllRecords>
+                  <met:object>?</met:object>
+                  <!--Optional:-->
+                  <met:viewAllFields>?</met:viewAllFields>
+                  <!--Optional:-->
+                  <met:viewAllRecords>?</met:viewAllRecords>
+               </met:objectPermissions>
+               <!--Optional:-->
+               <met:packageType>?</met:packageType>
+               <!--Optional:-->
+               <met:postInstallClass>?</met:postInstallClass>
+               <!--Optional:-->
+               <met:setupWeblink>?</met:setupWeblink>
+               <!--Zero or more repetitions:-->
+               <met:types>
+                  <!--Zero or more repetitions:-->
+                  <met:members>?</met:members>
+                  <met:name>?</met:name>
+               </met:types>
+               <!--Optional:-->
+               <met:uninstallClass>?</met:uninstallClass>
+               <met:version>?</met:version>
+            </met:unpackaged>
+         </met:retrieveRequest>
+      </met:retrieve>
+   </soapenv:Body>
+</soapenv:Envelope>

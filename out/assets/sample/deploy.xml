@@ -1,0 +1,18 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:met="http://soap.sforce.com/2006/04/metadata">
+   <soapenv:Header>
+      <met:SessionHeader>
+         <met:sessionId>SESSION_ID</met:sessionId>
+      </met:SessionHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <met:deploy>
+         <!-- Zip file has no components. Deployment will run the test classes only. -->
+         <met:ZipFile>UEsDBBQACAAIAPFu2FwAAAAAAAAAAAAAAAALACAAcGFja2FnZS54bWx1eAsAAQQAAAAABAAAAABVVA0AByYoPGpVKDxqOm08ajWMQQrCMBAA73lF2Huza5Eqsklvnj3oA5Y01mKTlCaIz7eHOreBYbj/xll/wlqmnCwcDIEOyedhSqOFx/3anKF3im/i3zIGvdWpWHjVulwQS5bFlGdefTA+R2yJOqQjxlBlkCrglN7g/e+6kyHGvynGfevUD1BLBwiZ/XnLdQAAAIgAAABQSwECFAMUAAgACADxbthcmf15y3UAAACIAAAACwAYAAAAAAAAAAAAtoEAAAAAcGFja2FnZS54bWx1eAsAAQQAAAAABAAAAABVVAUAASYoPGpQSwUGAAAAAAEAAQBRAAAAzgAAAAAA</met:ZipFile>
+         <met:DeployOptions>
+            <met:checkOnly>true</met:checkOnly>
+            <met:testLevel>RunLocalTests</met:testLevel>
+            <met:singlePackage>true</met:singlePackage>
+         </met:DeployOptions>
+      </met:deploy>
+   </soapenv:Body>
+</soapenv:Envelope>

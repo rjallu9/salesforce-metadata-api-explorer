@@ -1,0 +1,24 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:met="http://soap.sforce.com/2006/04/metadata">
+   <soapenv:Header>
+      <met:AllOrNoneHeader>
+         <met:allOrNone>false</met:allOrNone>
+      </met:AllOrNoneHeader>
+      <met:SessionHeader>
+         <met:sessionId>SESSION_ID</met:sessionId>
+      </met:SessionHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <met:updateMetadata>
+         <met:metadata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="met:CustomField">
+            <fullName>Account.AccountNumber__c</fullName>
+            <externalId>false</externalId>
+            <label>Account Number</label>
+            <length>100</length>
+            <required>false</required>
+            <trackFeedHistory>false</trackFeedHistory>
+            <type>Text</type>
+            <unique>true</unique>
+         </met:metadata>
+      </met:updateMetadata>
+   </soapenv:Body>
+</soapenv:Envelope>
